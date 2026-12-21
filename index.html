@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#090711">
+<title>VENOM LAUNCHER</title>
+<style>
+:root{--bg:#090711;--panel:#151122;--panel2:#1d1730;--purple:#9b5cff;--pink:#d36bff;--muted:#a69bb9;--line:#302543}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#291447 0,transparent 42%),var(--bg);color:#fff;font-family:Arial,sans-serif;min-height:100vh}
+.wrap{max-width:520px;margin:auto;padding:22px 18px 34px}.top{display:flex;justify-content:space-between;align-items:center}
+.brand{font-size:19px;font-weight:900;letter-spacing:2px}.brand span{color:var(--purple)}.tag{font-size:10px;color:#c9a9ff;border:1px solid #59368a;padding:6px 9px;border-radius:20px}
+.hero{padding:34px 0 24px}.eyebrow{color:var(--pink);font-size:10px;letter-spacing:3px;font-weight:bold}.hero h1{font-size:34px;line-height:1.08;margin:10px 0}.hero p{color:var(--muted);font-size:13px;line-height:1.5;margin:0}
+.card{background:linear-gradient(145deg,#1b1530,#100d19);border:1px solid var(--line);border-radius:18px;padding:18px;margin:12px 0;box-shadow:0 12px 35px #0005}
+.row{display:flex;align-items:center;justify-content:space-between;gap:12px}.label{font-size:11px;color:var(--muted);letter-spacing:1.5px}.version{font-size:21px;font-weight:800;margin-top:7px}
+select{background:#261b3b;color:#fff;border:1px solid #65429a;border-radius:10px;padding:11px 12px;font-weight:bold;max-width:155px}
+.play{width:100%;border:0;border-radius:13px;padding:16px;margin-top:16px;color:#fff;font-size:15px;font-weight:900;letter-spacing:2px;background:linear-gradient(100deg,#7134c8,#b35cff);box-shadow:0 7px 25px #8d45db55}
+.notice{font-size:11px;color:#b9abc9;line-height:1.5;margin-top:12px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.tile{background:#171222;border:1px solid var(--line);border-radius:14px;padding:15px;min-height:86px}.tile b{display:block;font-size:13px;margin-bottom:7px}.tile small{color:var(--muted);font-size:11px}
+.section{font-size:12px;letter-spacing:2px;color:#d9c6ff;margin:24px 2px 10px;font-weight:bold}
+.footer{text-align:center;color:#6f647e;font-size:10px;padding:26px 0 4px}
+button:active{transform:scale(.99)}
+</style></head>
+<body><main class="wrap">
+<header class="top"><div class="brand">VENOM<span>LAUNCHER</span></div><div class="tag">ANDROID EDITION</div></header>
+<section class="hero"><div class="eyebrow">YOUR GAME. YOUR CONTROL.</div><h1>Enter the<br><span style="color:#bd83ff">next dimension.</span></h1><p>A clean, community-focused launcher interface for Minecraft players.</p></section>
+<section class="card">
+ <div class="row"><div><div class="label">SELECTED VERSION</div><div class="version" id="versionName">1.21.4</div></div>
+ <select id="version" aria-label="Select version"><option>1.21.4</option><option>1.21.1</option><option>1.20.4</option><option>1.20.1</option></select></div>
+ <button class="play" onclick="showNotice()">▶ &nbsp; PLAY</button>
+ <div class="notice" id="notice">Launcher preview: game installation and launching are not connected yet.</div>
+</section>
+<div class="section">QUICK ACCESS</div><section class="grid">
+ <div class="tile" onclick="info('MODS')"><b>▦ &nbsp; Mods</b><small>Manage your add-ons</small></div>
+ <div class="tile" onclick="info('RESOURCE PACKS')"><b>◈ &nbsp; Resource packs</b><small>Customize your visuals</small></div>
+ <div class="tile" onclick="info('SETTINGS')"><b>⚙ &nbsp; Settings</b><small>Launcher preferences</small></div>
+ <div class="tile" onclick="info('ABOUT')"><b>✦ &nbsp; About</b><small>About Venom Launcher</small></div>
+</section>
+<div class="section">SYSTEM</div><section class="card"><div class="row"><span class="label">LAUNCHER STATUS</span><b style="color:#d5aaff;font-size:12px">PREVIEW BUILD</b></div><p class="notice">This is the first Android app shell. It does not yet authenticate with Microsoft, download Minecraft files, or start the game.</p></section>
+<footer class="footer">VENOM LAUNCHER • COMMUNITY PROJECT • v0.1.0</footer>
+</main>
+<script>
+const version=document.getElementById('version');version.addEventListener('change',()=>document.getElementById('versionName').textContent=version.value);
+function showNotice(){document.getElementById('notice').textContent='Coming next: secure sign-in, game files, and launch integration. This preview cannot start Minecraft yet.'}
+function info(section){document.getElementById('notice').textContent=section+' screen is planned for a future build.';window.scrollTo({top:document.body.scrollHeight,behavior:'smooth'})}
+</script></body></html>
