@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VENOM LAUNCHER</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;padding:22px;color:white;
+ font-family:Arial,sans-serif;
+ background:radial-gradient(circle at top right,#42166b,#090711 55%);
+}
+.brand{font-size:23px;font-weight:900;letter-spacing:2px}
+.brand span{color:#b66aff}
+.tag{color:#c49aff;font-size:11px;margin-top:8px}
+.hero{margin-top:55px}
+h1{font-size:37px;line-height:1.1}
+.purple{color:#bd7aff}
+p{color:#aaa0bb;font-size:14px;line-height:1.5}
+.card{
+ background:#191326;border:1px solid #49305e;
+ border-radius:18px;padding:20px;margin-top:25px
+}
+.label{font-size:11px;color:#b7a7ca;letter-spacing:2px}
+select{
+ background:#302044;color:white;border:1px solid #8050a9;
+ padding:12px;border-radius:10px;margin-top:12px;width:100%
+}
+button{
+ width:100%;padding:17px;margin-top:20px;
+ border:0;border-radius:12px;color:white;
+ font-size:16px;font-weight:bold;
+ background:linear-gradient(90deg,#7738c9,#bd65ff)
+}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:15px}
+.tile{background:#191326;border:1px solid #39284d;border-radius:14px;padding:20px 12px}
+.tile b{display:block;margin-bottom:8px}
+.tile small{color:#aaa0bb}
+h3{font-size:12px;letter-spacing:2px;color:#d5b6ff;margin-top:30px}
+.footer{text-align:center;color:#756985;font-size:11px;margin-top:35px}
+</style>
+</head>
+<body>
+<div class="brand">VENOM<span>LAUNCHER</span></div>
+<div class="tag">ANDROID EDITION • v0.1.0</div>
+
+<div class="hero">
+<h1>ENTER THE<br><span class="purple">NEXT DIMENSION.</span></h1>
+<p>Your Minecraft launcher experience starts here.</p>
+</div>
+
+<div class="card">
+<div class="label">SELECT GAME VERSION</div>
+<select id="version">
+<option>1.21.4</option>
+<option>1.21.1</option>
+<option>1.20.4</option>
+<option>1.20.1</option>
+</select>
+<button onclick="alert('Minecraft launching is coming in a future build!')">▶ PLAY</button>
+<p>First preview build. Game installation is not connected yet.</p>
+</div>
+
+<h3>QUICK ACCESS</h3>
+<div class="grid">
+<div class="tile"><b>▦ Mods</b><small>Manage add-ons</small></div>
+<div class="tile"><b>◈ Resource Packs</b><small>Customize visuals</small></div>
+<div class="tile"><b>⚙ Settings</b><small>Preferences</small></div>
+<div class="tile"><b>✦ About</b><small>About Venom</small></div>
+</div>
+
+<div class="footer">VENOM LAUNCHER • COMMUNITY PROJECT</div>
+</body>
+</html>
